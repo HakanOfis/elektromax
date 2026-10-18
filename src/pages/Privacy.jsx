@@ -1,8 +1,7 @@
 import Layout from "@/components/Layout";
 import { useContactLinks, useI18n } from "@/lib/i18n";
 
-// Ondernemingsnummer (KBO) invullen zodra bekend, bv. "BE 0123.456.789"; leeg = niet tonen.
-const KBO = "";
+export const KBO = "BE 0785.808.975";
 const UPDATED = "18 oktober 2026";
 
 function Section({ title, children }) {
@@ -40,8 +39,8 @@ export default function Privacy() {
             persoonsgegevens zoals beschreven in deze verklaring.
           </p>
           <ul className="list-disc space-y-1 pl-5">
-            <li>Naam: {content.name}</li>
-            {KBO && <li>Ondernemingsnummer: {KBO}</li>}
+            <li>Naam: {content.name} (eenmanszaak, zelfstandige)</li>
+            <li>Ondernemingsnummer / btw: {KBO}</li>
             <li>
               E-mail: <a href={links.mail} className="font-semibold text-navy underline">{email}</a>
             </li>
@@ -104,7 +103,7 @@ export default function Privacy() {
 
         <Section title="5. Hoe lang bewaren we je gegevens?">
           <ul className="list-disc space-y-1 pl-5">
-            <li>Aanvragen die niet tot een opdracht leiden: maximaal 2 jaar.</li>
+            <li>Aanvragen bewaren we in onze mailbox. Aanvragen die niet tot een opdracht leiden: maximaal 2 jaar.</li>
             <li>Gegevens van klanten en facturen: 7 jaar, zoals de Belgische boekhoudwetgeving vereist.</li>
           </ul>
         </Section>

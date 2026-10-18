@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 
 import { Logo } from "@/components/Logo";
+import { KBO } from "@/pages/Privacy";
 import { useContactLinks, useI18n } from "@/lib/i18n";
 
 export default function Footer() {
@@ -77,7 +78,7 @@ export default function Footer() {
       <div className="relative border-t border-white/10">
         <div className="container-x flex flex-col gap-2 py-6 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between">
           <span>
-            © {year} {content.name}. {ui.footer.rights}
+            © {year} {content.name} · BTW {KBO}. {ui.footer.rights}
           </span>
           <span className="flex gap-4">
             <Link to="/privacy" className="transition hover:text-volt">Privacy</Link>
