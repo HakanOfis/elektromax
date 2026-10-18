@@ -2,7 +2,7 @@
 // en 404.html vangt alle overige paden op.
 import { copyFileSync, mkdirSync } from "node:fs";
 
-const sections = ["diensten", "services", "hizmetler", "projecten", "projects", "projeler", "over-ons", "about", "hakkimizda", "contact", "iletisim"];
+const sections = ["diensten", "services", "hizmetler", "projecten", "projects", "projeler", "over-ons", "about", "hakkimizda", "contact", "iletisim", "privacy"];
 const serviceSlugs = {
   diensten: ["algemene-elektriciteitswerken", "keuring-arei", "nieuwbouw-werf", "ev-laadpalen", "camerabewaking-parlofonie"],
   services: ["general-electrical-works", "inspection-arei", "new-construction", "ev-charging-stations", "cctv-intercom"],

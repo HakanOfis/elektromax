@@ -5,6 +5,7 @@ import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import Home from "@/pages/Home";
 import NotFound from "@/pages/NotFound";
+import Privacy from "@/pages/Privacy";
 import Projects from "@/pages/Projects";
 import ServiceDetail from "@/pages/ServiceDetail";
 import Services from "@/pages/Services";
@@ -41,6 +42,7 @@ export default function App() {
           {SECTIONS.contact.map((p) => (
             <Route key={p} path={p} element={<Contact />} />
           ))}
+          <Route path="/privacy" element={<Privacy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </I18nProvider>

@@ -79,7 +79,7 @@ export default function Layout({ title, description, children }) {
       <Footer />
       <WhatsAppFab />
       <MobileCallBar />
-      <OfferDialog />
+      {pathname !== "/privacy" && <OfferDialog />}
     </div>
   );
 }

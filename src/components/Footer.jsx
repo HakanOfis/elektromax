@@ -79,7 +79,10 @@ export default function Footer() {
           <span>
             © {year} {content.name}. {ui.footer.rights}
           </span>
-          <span>www.maxelektro.be</span>
+          <span className="flex gap-4">
+            <Link to="/privacy" className="transition hover:text-volt">Privacy</Link>
+            <span>www.maxelektro.be</span>
+          </span>
         </div>
       </div>
     </footer>
