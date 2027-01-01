@@ -1592,6 +1592,10 @@
   },
   "extras": {
     "nl": {
+      "videoKicker": "Video",
+      "videoTitle": "Thuis uw wagen opladen",
+      "videoLead": "Bekijk in een korte video hoe een laadpaal aan huis eruit kan zien. Elektromax zorgt voor een installatie afgestemd op uw woning.",
+      "videoPlay": "Video afspelen",
       "heroBadge": "35 jaar ervaring · Regio Antwerpen",
       "heroTitle": [
         "Laadpaal thuis",
@@ -1834,6 +1838,10 @@
       "projectsLeadKicker": "Typische opdrachten"
     },
     "en": {
+      "videoKicker": "Video",
+      "videoTitle": "Charging your car at home",
+      "videoLead": "See in a short video what a charging point at home can look like. Elektromax provides an installation tailored to your home. The video is in Dutch.",
+      "videoPlay": "Play video",
       "heroBadge": "35 years of experience · Antwerp Region",
       "heroTitle": [
         "Need a home",
@@ -2076,6 +2084,10 @@
       "projectsLeadKicker": "Typical jobs"
     },
     "tr": {
+      "videoKicker": "Video",
+      "videoTitle": "Aracınızı evde şarj edin",
+      "videoLead": "Evde şarj istasyonunun nasıl görünebileceğini kısa bir videoda izleyin. Elektromax evinize uygun kurulum yapar. Video Hollandacadır.",
+      "videoPlay": "Videoyu oynat",
       "heroBadge": "35 yıllık tecrübe · Antwerpen bölgesi",
       "heroTitle": [
         "Evinize şarj istasyonu",

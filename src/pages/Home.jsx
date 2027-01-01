@@ -1,7 +1,7 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
-import { ArrowRight, ArrowUpRight, BadgeCheck, Bolt, Cable, Cctv, Check, Phone, PlugZap, ShieldCheck, Zap } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, Bolt, Cable, Cctv, Check, Phone, Play, PlugZap, ShieldCheck, Zap } from "lucide-react";
 
 import CircuitBackground from "@/components/CircuitBackground";
 import Layout from "@/components/Layout";
@@ -177,6 +177,60 @@ function WorksMarquee() {
         ))}
       </div>
     </div>
+  );
+}
+
+const REEL = `${import.meta.env.BASE_URL}video/elektromax-laadpaal-reel`;
+
+// Verticale reel over thuisladen: speelt pas na een klik, daarna met de gewone videobediening.
+function VideoSection() {
+  const { ui, x } = useI18n();
+  const ref = useRef(null);
+  const [started, setStarted] = useState(false);
+
+  const play = () => {
+    setStarted(true);
+    ref.current.play();
+    ref.current.focus();
+  };
+
+  return (
+    <section className="bg-paper py-16 sm:py-24">
+      <div className="container-x grid justify-items-center gap-10 lg:grid-cols-[1fr_auto] lg:grid-rows-[1fr_auto_auto_1fr] lg:justify-items-start lg:gap-x-20 lg:gap-y-8">
+        <SectionHeading kicker={x.videoKicker} title={x.videoTitle} lead={x.videoLead} className="lg:row-start-2" />
+
+        <div className="relative aspect-[9/16] w-full max-w-[20rem] overflow-hidden rounded-[2rem] bg-ink shadow-[0_30px_60px_-30px_rgba(11,42,91,0.55)] lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:w-[20rem]">
+          <video
+            ref={ref}
+            className="h-full w-full object-contain"
+            src={`${REEL}.mp4`}
+            poster={`${REEL}-poster.webp`}
+            preload="none"
+            playsInline
+            controls={started}
+            onPlay={() => setStarted(true)}
+          />
+          {started ? null : (
+            <button
+              type="button"
+              onClick={play}
+              aria-label={x.videoPlay}
+              className="group absolute inset-0 grid place-items-center outline-none focus-visible:ring-4 focus-visible:ring-volt focus-visible:ring-inset"
+            >
+              <span className="grid size-20 place-items-center rounded-full bg-volt text-ink shadow-xl transition group-hover:scale-110">
+                <Play className="ml-1 size-8 fill-ink" />
+              </span>
+            </button>
+          )}
+        </div>
+
+        <Reveal className="lg:row-start-3">
+          <Link to={ui.routes.contact} className={cn(cta({ size: "lg" }), "h-auto min-h-13 py-3 text-center whitespace-normal uppercase")}>
+            {x.heroCta} <ArrowRight className="transition group-hover:translate-x-1" />
+          </Link>
+        </Reveal>
+      </div>
+    </section>
   );
 }
 
@@ -404,6 +458,7 @@ export default function Home() {
     <Layout title={ui.meta.homeTitle} description={ui.meta.homeDescription}>
       <Hero />
       <WorksMarquee />
+      <VideoSection />
       <Stats />
       <ServicesGrid />
       <KeuringSection />
