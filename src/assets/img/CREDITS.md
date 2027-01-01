@@ -18,6 +18,7 @@ Tümü ticari kullanıma uygun lisanslı; atıf zorunlu değildir. WebP'ye dön�
 | elektricien-meting.webp | Unsplash photo-1621905251189-08b45d6a269e | Unsplash License |
 | nieuwbouw.webp | Unsplash photo-1504307651254-35680f356dfd | Unsplash License |
 | laadpaal.webp | Unsplash photo-1593941707882-a5bba14938c7 | Unsplash License |
+| laadpaal-thuis.webp | Unsplash photo-1726220198700-9a50ee1afa6c | Unsplash License |
 | camera-wand.webp | Unsplash photo-1557597774-9d273605dfa9 | Unsplash License |
 
 Logo, favicon, devre kartı animasyonu ve radar görseli kodla üretilmiş SVG'lerdir.

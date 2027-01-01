@@ -117,7 +117,7 @@ function Hero() {
             transition={{ duration: 1, ease: EASE, delay: 0.2 }}
             className="relative ml-auto aspect-[4/5] w-[82%] overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl"
           >
-            <img src={img.elektricienKast} alt="Elektrische wagen aan het opladen" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={img.elektricienKast} alt="Elektrische wagen aan het opladen" className="h-full w-full object-cover object-[45%_50%]" fetchPriority="high" />
             <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
           </motion.div>
 
@@ -126,7 +126,7 @@ function Hero() {
             initial={reduce ? false : { opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.9, ease: EASE, delay: 0.6 }}
-            className="absolute bottom-10 left-0 w-[46%] overflow-hidden rounded-2xl border-4 border-ink shadow-2xl"
+            className="absolute -bottom-6 left-0 w-[40%] overflow-hidden rounded-2xl border-4 border-ink shadow-2xl"
           >
             <img src={img.laadpaal} alt="Elektricien aan het werk in een zekeringkast" className="aspect-[4/3] w-full object-cover" />
           </motion.div>
