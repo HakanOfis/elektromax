@@ -16,8 +16,8 @@
     ]
   },
   "images": {
-    "hero": "elektricien-kast.webp",
-    "heroSmall": "laadpaal.webp",
+    "hero": "laadpaal.webp",
+    "heroSmall": "elektricien-kast.webp",
     "keuring": "zekeringkast.webp",
     "trust": "elektricien-werf.webp",
     "about": "elektricien-meting.webp",
@@ -1594,10 +1594,11 @@
     "nl": {
       "heroBadge": "35 jaar ervaring · Regio Antwerpen",
       "heroTitle": [
-        "Uw elektricien",
-        "in Antwerpen."
+        "Laadpaal thuis",
+        "laten installeren?"
       ],
-      "heroAccent": "Veilig. Netjes. AREI-conform.",
+      "heroAccent": "Laad uw elektrische wagen comfortabel thuis op. Elektromax zorgt voor een professionele installatie, afgestemd op uw woning en elektrische installatie.",
+      "heroCta": "Vraag gratis uw offerte aan",
       "heroChecks": [
         "Gratis offerte",
         "Klaar voor de keuring",
@@ -1835,10 +1836,11 @@
     "en": {
       "heroBadge": "35 years of experience · Antwerp Region",
       "heroTitle": [
-        "Your electrician",
-        "in Antwerp."
+        "Need a home",
+        "EV charger installed?"
       ],
-      "heroAccent": "Safe. Tidy. AREI-compliant.",
+      "heroAccent": "Charge your electric car comfortably at home. Elektromax provides a professional installation, tailored to your home and electrical system.",
+      "heroCta": "Request your free quote",
       "heroChecks": [
         "Free quote",
         "Ready for inspection",
@@ -2076,10 +2078,11 @@
     "tr": {
       "heroBadge": "35 yıllık tecrübe · Antwerpen bölgesi",
       "heroTitle": [
-        "Antwerp'deki",
-        "elektrikçiniz."
+        "Evinize şarj istasyonu",
+        "mu kurdurmak istiyorsunuz?"
       ],
-      "heroAccent": "Güvenli. Temiz. AREI uyumlu.",
+      "heroAccent": "Elektrikli aracınızı evinizde rahatça şarj edin. Elektromax, evinize ve elektrik tesisatınıza uygun profesyonel kurulum yapar.",
+      "heroCta": "Ücretsiz teklifinizi isteyin",
       "heroChecks": [
         "Ücretsiz teklif",
         "Keuring'e hazır",

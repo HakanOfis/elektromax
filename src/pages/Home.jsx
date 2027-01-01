@@ -53,7 +53,7 @@ function Hero() {
             {x.heroBadge}
           </motion.div>
 
-          <h1 className="mt-6 text-[2.75rem] leading-[1.02] font-extrabold sm:text-6xl lg:text-7xl">
+          <h1 className="mt-6 text-[2.1rem] leading-[1.08] font-extrabold text-balance uppercase sm:text-5xl xl:text-6xl">
             {x.heroTitle.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-1">
                 <motion.span
@@ -72,27 +72,19 @@ function Hero() {
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.45 }}
-            className="mt-4 font-heading text-xl font-semibold text-white/90 sm:text-2xl"
+            className="mt-4 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg"
           >
             {x.heroAccent}
-          </motion.p>
-          <motion.p
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.55 }}
-            className="mt-5 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg"
-          >
-            {content.home.intro}
           </motion.p>
 
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.65 }}
-            className="mt-8 flex flex-col gap-3 sm:flex-row"
+            className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap"
           >
-            <Link to={ui.routes.contact} className={cta({ size: "lg" })}>
-              {x.freeQuote} <ArrowRight className="transition group-hover:translate-x-1" />
+            <Link to={ui.routes.contact} className={cn(cta({ size: "lg" }), "h-auto min-h-13 py-3 text-center whitespace-normal uppercase")}>
+              {x.heroCta} <ArrowRight className="transition group-hover:translate-x-1" />
             </Link>
             <a href={links.tel} className={cta({ variant: "ghostDark", size: "lg" })}>
               <Phone /> {content.contact.phone}
@@ -125,7 +117,7 @@ function Hero() {
             transition={{ duration: 1, ease: EASE, delay: 0.2 }}
             className="relative ml-auto aspect-[4/5] w-[82%] overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl"
           >
-            <img src={img.elektricienKast} alt="Elektricien aan het werk in een zekeringkast" className="h-full w-full object-cover" fetchPriority="high" />
+            <img src={img.elektricienKast} alt="Elektrische wagen aan het opladen" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
           </motion.div>
 
@@ -136,7 +128,7 @@ function Hero() {
             transition={{ duration: 0.9, ease: EASE, delay: 0.6 }}
             className="absolute bottom-10 left-0 w-[46%] overflow-hidden rounded-2xl border-4 border-ink shadow-2xl"
           >
-            <img src={img.laadpaal} alt="Laadpaal voor een elektrische wagen" className="aspect-[4/3] w-full object-cover" />
+            <img src={img.laadpaal} alt="Elektricien aan het werk in een zekeringkast" className="aspect-[4/3] w-full object-cover" />
           </motion.div>
 
           <motion.div
