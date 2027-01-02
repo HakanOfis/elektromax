@@ -6,6 +6,7 @@ import { motion } from "motion/react";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import OfferDialog from "@/components/OfferDialog";
+import VideoDialog from "@/components/VideoDialog";
 import { useContactLinks, useI18n } from "@/lib/i18n";
 
 function setMeta(name, value) {
@@ -79,7 +80,7 @@ export default function Layout({ title, description, children }) {
       <Footer />
       <WhatsAppFab />
       <MobileCallBar />
-      {pathname !== "/privacy" && <OfferDialog />}
+      {pathname === "/" ? <VideoDialog /> : pathname !== "/privacy" && <OfferDialog />}
     </div>
   );
 }

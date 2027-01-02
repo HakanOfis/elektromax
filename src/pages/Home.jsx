@@ -8,7 +8,7 @@ import Layout from "@/components/Layout";
 import { cta } from "@/components/cta";
 import { CountUp, Reveal, SectionHeading, Stagger, staggerItem } from "@/components/motion";
 import { AllWorks, AreaSection, CtaBand, FaqSection, ProcessSection } from "@/components/sections";
-import { img, photo, serviceImages } from "@/content/media";
+import { img, photo, reel, serviceImages } from "@/content/media";
 import { useContactLinks, useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
@@ -180,8 +180,6 @@ function WorksMarquee() {
   );
 }
 
-const REEL = `${import.meta.env.BASE_URL}video/elektromax-laadpaal-reel`;
-
 // Verticale reel over thuisladen: speelt pas na een klik, daarna met de gewone videobediening.
 function VideoSection() {
   const { ui, x } = useI18n();
@@ -203,8 +201,8 @@ function VideoSection() {
           <video
             ref={ref}
             className="h-full w-full object-contain"
-            src={`${REEL}.mp4`}
-            poster={`${REEL}-poster.webp`}
+            src={`${reel}.mp4`}
+            poster={`${reel}-poster.webp`}
             preload="none"
             playsInline
             controls={started}

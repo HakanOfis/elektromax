@@ -5,6 +5,8 @@ import data from "./site.json";
 const files = import.meta.glob("../assets/img/*.{webp,jpg,jpeg,png}", { eager: true, import: "default" });
 const byName = Object.fromEntries(Object.entries(files).map(([path, url]) => [path.split("/").pop(), url]));
 
+export const reel = `${import.meta.env.BASE_URL}video/elektromax-laadpaal-reel`;
+
 export const photo = (name) => byName[name];
 
 const slot = (key) => byName[data.images[key]];
